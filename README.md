@@ -29,5 +29,11 @@ Every module in this repository implements foundational algorithms, evaluation p
 ```text
 ai-eng-foundations/
 ├── week-01/
-│   └── metrics.py      # From-scratch confusion matrix, Precision/Recall/F1, and threshold tuning
+│   │── metrics.py
+│   │── pandas_basics.ipynb
+│   │──
+│   │──
+│   │──
+│   │──
+│   │──  
 └── README.md
